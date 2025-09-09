@@ -17,6 +17,11 @@
     },
     "apps/api": {
       "name": "api",
+      "dependencies": {
+        "@types/express": "^5.0.3",
+        "db": "*",
+        "express": "^5.1.0",
+      },
       "devDependencies": {
         "@types/bun": "latest",
       },
